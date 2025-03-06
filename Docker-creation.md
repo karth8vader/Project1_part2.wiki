@@ -26,4 +26,5 @@ Tag the image before pushing:
 "docker tag project1 your-dockerhub-username/project1"
 "docker push your-dockerhub-username/project1"
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741247161/Screenshot_2025-03-05_at_11.17.31_PM_iszij7.png)
+![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741254854/Screenshot_2025-03-06_at_1.53.54_AM_ys4j9x.png)
 
