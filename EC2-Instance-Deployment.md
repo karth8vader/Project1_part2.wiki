@@ -29,6 +29,7 @@ Step 7 Run these command to Install docker and pull the image and Launch an Inst
 "sudo docker run -p 80:80 your-username/project1:latest"
 
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741249394/Ec2Image13_eqc8at.webp)
+![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741249394/Ec2Image14_eeepho.webp)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741249394/Ec2Image15_vnpunw.webp)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741249394/Ec2Image16_smqdp4.webp)
 
