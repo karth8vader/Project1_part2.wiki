@@ -1,1 +1,1 @@
-none
+[Special_Issues.pdf](https://www.icloud.com/iclouddrive/05eM87d5FE-mtf5rCVoY5WgoQ#CS651_Project1_SpecialIssues)
