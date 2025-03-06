@@ -19,10 +19,7 @@ Step 5 Launch Instance
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741249391/Ec2Image9_i2kio7.webp)
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741249391/Ec2Image10_kd7c9a.webp)
 
-Step 6 Open the Terminal And Run the following commands
-Copy these commands from the EC2 SSH Client an Ubuntu terminal will launch
-"chmod 400 "your-key-value-pair-file.pem"
-"ssh -i "your-key-value-pair-file.pem" [ubuntu@ec2-35-173-205-36.compute-1.amazonaws.com](mailto:ubuntu@ec2-35-173-205-36.compute-1.amazonaws.com)"
+Step 6 Open the Instance and click on connect and select EC2 Instance Connect 
 ![](https://res.cloudinary.com/dkywed6i2/image/upload/v1741249392/Ec2Image12_vdiwwc.webp)
 
 Step 7 Run these command to Install docker and pull the image and Launch an Instance on EC2 server
