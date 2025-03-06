@@ -4,8 +4,7 @@ This is a step-by-step instructions on how to build, tag, push, and run a Docker
 
 Building a Docker image for a React project.
 Running the container locally.
-Pushing the image to Docker Hub (or AWS ECR if applicable).
-Deploying the container on an EC2 instance.
+Pushing the image to Docker Hub.
 
 Step 1: Create a Dockerfile
 The Dockerfile is used to build the Docker image. Below is the Dockerfile for a React app:
